@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7f3" />
+    <meta
+      name="description"
+      content="Learn 27 essential DSA topics with beginner-friendly Hinglish explanations, Python examples, real-world analogies, and interview-style practice."
+    />
+    <link rel="icon" href="data:," />
+    <title>CodeYatra — DSA, one idea at a time</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#" aria-label="CodeYatra home">
+          <span class="brand-mark" aria-hidden="true">c<span>.</span></span>
+          <span class="brand-name">codeyatra<span class="brand-dot">.</span></span>
+        </a>
+        <p class="brand-caption">YOUR FRIENDLY DSA FIELD GUIDE</p>
+
+        <div class="sidebar-label-row">
+          <span class="sidebar-label">YOUR ROADMAP</span>
+          <span class="topic-count" id="topic-count">27 topics</span>
+        </div>
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="topic-search" type="search" placeholder="Find a topic..." autocomplete="off" />
+          <kbd>/</kbd>
+        </label>
+        <nav class="topic-nav" id="topic-nav" aria-label="DSA topics"></nav>
+        <div class="sidebar-footer">
+          <span class="footer-sparkle" aria-hidden="true">✳</span>
+          <p>Small steps.<br /><strong>Big breakthroughs.</strong></p>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button class="mobile-menu" id="menu-toggle" aria-label="Open topic menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+          </button>
+          <div class="breadcrumb"><span>LEARNING PATH</span><span class="crumb-slash">/</span><span id="breadcrumb-topic">DSA fundamentals</span></div>
+          <div class="topbar-right">
+            <span class="streak"><span aria-hidden="true">✦</span> Learn at your pace</span>
+            <button class="progress-pill" id="progress-pill" aria-label="Your learning progress"><span class="progress-dot"></span><span id="progress-label">0 / 27 done</span></button>
+          </div>
+        </header>
+
+        <section class="lesson" id="lesson" aria-live="polite"></section>
+        <footer class="page-footer"><span>Made for curious minds.</span><span>One concept at a time <span class="footer-heart">♥</span></span></footer>
+      </main>
+    </div>
+    <div class="mobile-backdrop" id="mobile-backdrop"></div>
+  </body>
+</html>
